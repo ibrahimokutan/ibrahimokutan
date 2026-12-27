@@ -66,9 +66,3 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=googlecloud" height="40" alt="googlecloud logo"  />
 </div>
-
-###
-
-<img src="https://raw.githubusercontent.com/ibrahimokutan/ibrahimokutan/output/snake.svg" alt="Snake animation" />
-
-###
